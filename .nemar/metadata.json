@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "San Juan, Juan": {
+      "orcid": "0000-0001-5368-8839",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/dvn/znzzbv",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0179150",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000716",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000716",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: fNIRS RSFC in Tinnitus",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "285 MB (19 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, comprising eight non-tinnitus controls and ten individuals with subjective bilateral tinnitus. The data support an analysis of resting state functional connectivity (RSFC) differences in auditory and non-auditory brain regions in tinnitus. This copy is a BIDS-NIRS (SNIRF) conversion of the public Harvard Dataverse replication release.",
+  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm were originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling or cropping. Raw intensity was written as the data time series, with events derived from the stimulus onsets. The probe layout is 2-D only.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Tinnitus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014012"
+    },
+    {
+      "term": "resting state functional connectivity"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
+  "source_hash": "67e01e1175a8990697c1c42ecc6a4b7d98043b5d0e1e3861107147fccc289e91"
+}
