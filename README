@@ -1,0 +1,54 @@
+# Replication Data for: fNIRS RSFC in Tinnitus
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This is the data for a manuscript titled "Tinnitus Alters Resting State Functional Connectivity (RSFC) in Human Auditory and Non-Auditory Brain Regions as Measured by Functional Near-Infrared Spectroscopy (fNIRS)" submitted to PLOS
+
+## Source
+
+- Repository: dataverse (dataverse:10.7910/dvn/znzzbv)
+- Dataset DOI: https://doi.org/10.7910/dvn/znzzbv
+- URL: https://doi.org/10.7910/DVN/ZNZZBV
+- Creators (repository metadata): San Juan, Juan
+- Publication year: 2017
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.1371/journal.pone.0179150 (Tinnitus alters resting state functional connectivity (RSFC) in human auditory and non-auditory brain regions as measured by functional near-infrared spectroscopy (fNIRS)) [paper link (confirmed, repo;reverse)]
+
+## Contents of this copy
+
+- Recordings converted: 18 of 18 selected (nirs files in the release); subjects: 18; total duration: 5.303 h.
+- fNIRS recording files found by the census, by format: {'nirs': 18}. Only the nirs files were converted.
+- Tasks (BIDS task labels): unknown.
+- Wavelengths (census, nm): 690; 830.
+- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1584}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 18 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus (average age: 48.7±16 years; 6 men) particip"
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus (average age: 48.7±16 years; 6 men) particip"
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus (average age: 48.7±16 years; 6 men) particip"
+- Census value, population: clinical: tinnitus (source: metadata text).
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 18 of 18 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 530 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 1; Rest; Hz750; BBN; Hz8000.
+

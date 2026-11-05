@@ -1,0 +1,12 @@
+{
+  "id": "dataverse_10_7910_dvn_znzzbv",
+  "cid": "dataverse:10.7910/dvn/znzzbv",
+  "format": "nirs",
+  "n_selected": 18,
+  "n_ok": 18,
+  "n_fail": 0,
+  "subjects": 18,
+  "hours": 5.303,
+  "rt_all": true,
+  "converter_commit": "4efc8a880f"
+}
