@@ -1,0 +1,9 @@
+Paper: Tinnitus alters resting state functional connectivity (RSFC) in human auditory and non-auditory brain regions as measured by functional near-infrared spectroscopy (fNIRS)
+DOI: https://doi.org/10.1371/journal.pone.0179150
+Journal / year: PLoS ONE 2017
+File: 10.1371_journal.pone.0179150.pdf (sha256 a7babc05a1b86612b1e73a2a6ddd28c239c70f8bec2dffc6c265a1a55bc5aacb, 8702876 bytes)
+Downloaded from: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable (final URL https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W2625950646 location https://doi.org/10.1371/journal.pone.0179150 field "license" = 'cc-by'; retrieved 2026-11-05T11:14:32Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

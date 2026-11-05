@@ -1,0 +1,18 @@
+{
+ "id": "dataverse_10_7910_dvn_znzzbv",
+ "cid": "dataverse:10.7910/dvn/znzzbv",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "5.3",
+ "participants": "18",
+ "format": "nirs",
+ "device": "unknown",
+ "licence": "CC0-1.0",
+ "size_gb": "0.67",
+ "n_files": "18",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.7910_dvn_znzzbv",
+ "title": "Replication Data for: fNIRS RSFC in Tinnitus"
+}

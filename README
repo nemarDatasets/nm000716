@@ -1,4 +1,4 @@
-# Replication Data for: fNIRS RSFC in Tinnitus
+# Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -52,3 +52,10 @@ This is the data for a manuscript titled "Tinnitus Alters Resting State Function
 - 530 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Condition labels found by the census: 1; Rest; Hz750; BBN; Hz8000.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dataverse_10.7910_dvn_znzzbv/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0179150.pdf: open-access PDF of the paper (CC-BY).

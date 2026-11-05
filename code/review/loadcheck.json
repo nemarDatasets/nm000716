@@ -1,0 +1,512 @@
+{
+ "id": "dataverse_10_7910_dvn_znzzbv",
+ "n_files": 18,
+ "checked": 18,
+ "files": [
+  {
+   "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ003_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21340,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 58921.67929869141
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ004/nirs/sub-BZZ004_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ004_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 50.0,
+   "n_times": 52600,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 13146.209372462064
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ005/nirs/sub-BZZ005_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ005_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 20940,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 11486.72712795925
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ007/nirs/sub-BZZ007_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21140,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 54,
+   "annotations": 54,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 16753.805310457807
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ008/nirs/sub-BZZ008_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21120,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 52,
+   "annotations": 52,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 29316.682931360094
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ009/nirs/sub-BZZ009_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21040,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 17238.883417697474
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ014/nirs/sub-BZZ014_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ014_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21080,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 55026.6558509335
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ016/nirs/sub-BZZ016_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ016_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21300,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 68460.0785645015
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ018/nirs/sub-BZZ018_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ018_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21200,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 49839.892444336
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ019/nirs/sub-BZZ019_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21080,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 56982.75047931251
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ020/nirs/sub-BZZ020_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21780,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 9002.205975839439
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ021/nirs/sub-BZZ021_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21200,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 29025.876251051668
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ023/nirs/sub-BZZ023_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ023_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21200,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 49546.28984286369
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ024/nirs/sub-BZZ024_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21140,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 52990.9584540792
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ025/nirs/sub-BZZ025_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21440,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 60189.16496969496
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ026/nirs/sub-BZZ026_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21160,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 48682.93867001971
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ027/nirs/sub-BZZ027_task-unknown_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21460,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": 53,
+   "annotations": 53,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 53109.829094399945
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-BZZ028/nirs/sub-BZZ028_task-unknown_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-BZZ028_task-unknown.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 88,
+   "types": {
+    "fnirs_cw_amplitude": 88
+   },
+   "n_fnirs": 88,
+   "sfreq": 20.0,
+   "n_times": 21140,
+   "sidecar_sfreq": 20.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 61676.6657656438
+   },
+   "wavelengths": [
+    690.0,
+    830.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1584
+ },
+ "sfreqs": [
+  20.0,
+  50.0
+ ],
+ "annotations_total": 530,
+ "verdict": "LOAD_OK",
+ "seconds": 14.3
+}

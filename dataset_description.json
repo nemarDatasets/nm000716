@@ -1,5 +1,5 @@
 {
-  "Name": "Replication Data for: fNIRS RSFC in Tinnitus",
+  "Name": "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

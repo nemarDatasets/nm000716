@@ -1,0 +1,48 @@
+{
+ "id": "dataverse_10_7910_dvn_znzzbv",
+ "cid": "dataverse:10.7910/dvn/znzzbv",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 542,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 370,
+   "warning:JSON_KEY_RECOMMENDED": 163,
+   "warning:EVENTS_TSV_MISSING": 8,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 18,
+  "ok": 18,
+  "data_exact": 18,
+  "n_times_ok": 18,
+  "time_equal": 18,
+  "mne_ok": 18
+ },
+ "events": {
+  "expected": 530,
+  "tsv": 530,
+  "src_stim_rows": 530,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [
+  "task label unknown"
+ ],
+ "privacy": {
+  "n_files": 106,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 106,
+ "bytes": 298769350,
+ "subjects": 18,
+ "hours": 5.303,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
