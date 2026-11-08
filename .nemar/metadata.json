@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, eight non-tinnitus controls and ten with subjective bilateral tinnitus, converted to BIDS-NIRS (SNIRF). The data were collected to examine how tinnitus alters resting-state functional connectivity in auditory and non-auditory brain regions. Recordings use two wavelengths (690 and 830 nm) and total about 5.3 hours. This is a BIDS conversion of the original public Harvard Dataverse release.",
-  "methods_description": "Continuous-wave fNIRS recordings at 690 and 830 nm, originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling, or cropping. Probe layouts are 2-D only. Events mark stimuli such as Rest, BBN, Hz750, and Hz8000.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, eight non-tinnitus controls and ten with subjective bilateral tinnitus, used to examine resting-state functional connectivity in auditory and non-auditory brain regions. Data were acquired with a TechEn CW6 system at 690 and 830 nm and are provided in BIDS-NIRS (SNIRF) format. This is a converted copy of the public Harvard Dataverse release.",
+  "methods_description": "Continuous-wave fNIRS (TechEn CW6, 690/830 nm, 20 Hz sampling in most recordings, 22 channels per hemisphere) was recorded during 60-s silent baselines before and after a passive auditory block paradigm using pure tones, broadband noise and silence. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,16 +26,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D014012"
     },
     {
-      "term": "resting state"
-    },
-    {
-      "term": "functional connectivity"
+      "term": "resting-state functional connectivity"
     },
     {
       "term": "auditory cortex"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -80,5 +79,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "f0e766ceb9b52943eb4e356210df412ef483a4a51217355ec31fee4fc1bd87a4"
+  "source_hash": "f1cce5610bf05977b4396c12b2c69d486b22ee293e5fd7ff1326cdb6d1e10d4a"
 }
