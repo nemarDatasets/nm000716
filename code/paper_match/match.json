@@ -1,0 +1,379 @@
+{
+ "nm": "nm000716",
+ "written_utc": "2026-11-08T16:58:13Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000716",
+  "branch": "main",
+  "sha": "cbbed010a190c2337863bd4cb9c9cc50274ce9fb",
+  "commit_date": "2026-11-05T18:10:51+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:38:40Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0179150",
+  "title": "Tinnitus alters resting state functional connectivity (RSFC) in human auditory and non-auditory brain regions as measured by functional near-infrared spectroscopy (fNIRS)",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable",
+  "indexed_text": "text/nm000716__0.txt",
+  "kind": "paper",
+  "first_author": "Juan San Juan",
+  "year": 2017,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000716.txt",
+  "meta": "text/nm000716.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "all .nirs files in Dataverse doi:10.7910/DVN/ZNZZBV",
+    "deposit": "ReferencesAndLinks https://doi.org/10.7910/dvn/znzzbv and https://doi.org/10.1371/journal.pone.0179150",
+    "quote": "All .nirsfilesare availablefrom the Dataversedatabase(doi:10. 7910/DVN/ZNZZBV).",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 1, paragraph 3 of text/nm000716__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "8 controls + 10 tinnitus adults (18)",
+    "deposit": "18 sub-* folders, 18 snirf",
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "60-s silent baselines before and after a passive auditory block paradigm (pure tones, broadband noise, silence)",
+    "deposit": "TaskName unknown",
+    "quote": "functional brain connectivity was measured during a 60-second baseline/period of silence before and after a passive auditory challenge",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 1, paragraph 1 of text/nm000716__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "TechEn CW6, 690/830 nm, 20 Hz (one participant at 50 Hz), 22 channels per hemisphere",
+    "deposit": "atlas TechEn CW6; SamplingFrequency 20 (17 files), 50 (1); 44 pairs; 690/830",
+    "quote": "We used a continuous wave fNIRS system (CW6, Techen, Inc., USA) with two wavelengths (690 and 830nm).",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Juan San Juan (first author), Basura lab, University of Michigan",
+    "deposit": "Authors: San Juan, Juan"
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE June 2017",
+    "deposit": "Dataverse record 2017; Name '(Juan et al. 2017)'"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "TechEn",
+    "quote": "We used a continuous wave fNIRS system (CW6, Techen, Inc., USA) with two wavelengths (690 and 830nm).",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "CW6",
+    "quote": "We used a continuous wave fNIRS system (CW6, Techen, Inc., USA) with two wavelengths (690 and 830nm).",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     690,
+     830
+    ],
+    "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     690,
+     830
+    ],
+    "quote": "We used a continuous wave fNIRS system (CW6, Techen, Inc., USA) with two wavelengths (690 and 830nm).",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": [
+     20.0,
+     50.0
+    ],
+    "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_nirs.json (SamplingFrequency; 2 distinct value(s) over 18 sidecars)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "The data were collected at a sampling rate of 20Hz, except for one participant whose recording was performed at 50Hz and subsequently down-sampled.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "one participant recorded at 50 Hz (deposit keeps one 50 Hz file)"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "silicone band with 30 optodes wrapped around the head, secured with Velcro straps",
+    "quote": "We developed a cap configuration consisting of a silicone band containing 30 optodes (15 per hemisphere; Fig 1) that was wrapped circumferentially around the head and secured using Velcro straps.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 16,
+    "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 18 sidecars)"
+   },
+   "paper": {
+    "value": 14,
+    "quote": "Each hemisphere contained 8 detectors and 7 emitters organized in 5 x 3 arrays over the frontal, temporal, parietal and occipital lobes.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "7 emitters per hemisphere"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 24,
+    "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 18 sidecars)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "Each hemisphere contained 8 detectors and 7 emitters organized in 5 x 3 arrays over the frontal, temporal, parietal and occipital lobes.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "8 detectors per hemisphere"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 44,
+    "file": "sub-BZZ003/nirs/sub-BZZ003_task-unknown_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 44,
+    "quote": "This source-detector pair arrangement yielded 22 channels on each hemisphere.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "22 per hemisphere"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "The distance between each source and detector was 3 cm.",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (n/a)",
+    "file": "sub-BZZ003/nirs/sub-BZZ003_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "the International 10–20 System for EEG electrode placement [16] with bilateral T3/T4 coordinates for temporal lobe optode placements",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 19 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "T3",
+     "T4"
+    ],
+    "quote": "the positions of T3 and T4 were confirmed prior to and following the recording sessions",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "frontal",
+     "temporal (primary auditory cortex ROI)",
+     "parietal",
+     "occipital"
+    ],
+    "quote": "organized in 5 x 3 arrays over the frontal, temporal, parietal and occipital lobes || The region of interest (ROI) included primary auditory cortex (temporal lobe including superior temporal plane)",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 18 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "bilateral"
+  },
+  {
+   "fact": "placement.digitized",
+   "deposit": {
+    "value": "optode coordinates present",
+    "file": "sub-BZZ003/nirs/sub-BZZ003_optodes.tsv"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "We used a 3D magnetic digitizer (Polhemus Patriot digitizer, Vermont, USA) to spatially locate fNIRS optode positions",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 21 of text/nm000716__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Polhemus Patriot",
+    "quote": "We used a 3D magnetic digitizer (Polhemus Patriot digitizer, Vermont, USA) to spatially locate fNIRS optode positions",
+    "location": "page 4",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 4, paragraph 21 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 18,
+    "file": "sub-* folders (18); participants.tsv rows 18"
+   },
+   "paper": {
+    "value": 18,
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "8 controls + 10 tinnitus"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": {
+     "controls": 25.4,
+     "tinnitus": 48.7
+    },
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus (average age: 48.7±16 years; 6 men)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": {
+     "controls": 7.3,
+     "tinnitus": 16
+    },
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus (average age: 48.7±16 years; 6 men)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "patients: subjective bilateral tinnitus",
+     "adults (non-tinnitus controls)"
+    ],
+    "quote": "Eight non-tinnitus controls (average age: 25.4±7.3 years, 5 men) and ten adults with subjective, bilateral tinnitus",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "University of Michigan Institutional Review Board",
+   "quote": "The University of Michigan Institutional Review Board approved the study",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent from each participant",
+   "quote": "Written informed consent was obtained from each participant after an extensive explanation of the protocol",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0179150&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0179150; page 3, paragraph 15 of text/nm000716__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)",
+  "parsed": {
+   "surname": "Juan",
+   "year": 2017
+  },
+  "document_first_author": "Juan San Juan",
+  "document_year": 2017,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

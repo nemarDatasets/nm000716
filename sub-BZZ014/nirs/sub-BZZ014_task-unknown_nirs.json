@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 16,
   "NIRSDetectorOptodeCount": 24,
   "RecordingDuration": 1054.0,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "TechEn",
+  "ManufacturersModelName": "CW6",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to T3, T4, over frontal, temporal (primary auditory cortex ROI), parietal (see README)"
 }
