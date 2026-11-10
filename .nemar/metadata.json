@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, eight non-tinnitus controls and ten with subjective bilateral tinnitus, used to examine resting-state functional connectivity in auditory and non-auditory brain regions. Data were acquired with a TechEn CW6 system at 690 and 830 nm and are provided in BIDS-NIRS (SNIRF) format. This is a converted copy of the public Harvard Dataverse release.",
-  "methods_description": "Continuous-wave fNIRS (TechEn CW6, 690/830 nm, 20 Hz sampling in most recordings, 22 channels per hemisphere) was recorded during 60-s silent baselines before and after a passive auditory block paradigm using pure tones, broadband noise and silence. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, 8 non-tinnitus controls and 10 with subjective bilateral tinnitus. The data were collected to examine how tinnitus alters resting-state functional connectivity in auditory and non-auditory brain regions. Recordings were acquired with a TechEn CW6 system at 690 and 830 nm and are provided in BIDS-NIRS (SNIRF) format, with 60-s silent baselines surrounding a passive auditory block paradigm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690/830 nm, 20 Hz sampling, one participant at 50 Hz) using 22 channels per hemisphere on a silicone band with 30 optodes placed relative to the 10-20 system over frontal, temporal, parietal and occipital regions. Recordings included 60-s silent baselines before and after a passive auditory block paradigm of pure tones, broadband noise and silence. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,18 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "f1cce5610bf05977b4396c12b2c69d486b22ee293e5fd7ff1326cdb6d1e10d4a"
+  "funding_references": [
+    {
+      "funder_name": "University of Michigan Center for Human Growth and Development"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "DC005658"
+    },
+    {
+      "funder_name": "Michigan Institute for Clinical and Health Research",
+      "award_number": "UL1TR000433"
+    }
+  ],
+  "source_hash": "b950055d3a0aea89e9fbb9ba71b6667de2ab0bc5b0af7d9d427f01ebee2ebe1d"
 }
