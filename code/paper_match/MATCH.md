@@ -2,7 +2,7 @@
 
 - Paper: Juan San Juan (first author) (2017). Tinnitus alters resting state functional connectivity (RSFC) in human auditory and non-auditory brain regions as measured by functional near-infrared spectroscopy (fNIRS). PLoS ONE. https://doi.org/10.1371/journal.pone.0179150
 - Association: confirmed (data statement: all .nirs files in Dataverse doi:10.7910/DVN/ZNZZBV / deposit ReferencesAndLinks https://doi.org/10.7910/dvn/znzzbv and https://doi.org/10.1371/ [...]; N: 8 controls + 10 tinnitus adults (18) / deposit 18 sub-* folders, 18 snirf; task: 60-s silent baselines before and after a passive auditory block paradigm (pure tones, broadband noise, silence) / deposit TaskName unknown; device: TechEn CW6, 690/830 nm, 20 Hz (one participant at 50 Hz), 22 channels per hemisphere / deposit atlas TechEn CW6; SamplingFrequency 20 (17 files), 50 (1) [...]; authors: Juan San Juan (first author), Basura lab, University of Michigan / deposit Authors: San Juan, Juan).
-- Match made by the facts lane against commit cbbed010a190c2337863bd4cb9c9cc50274ce9fb; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit cbbed010a190 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).

@@ -1,3 +1,6 @@
+1.0.4
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.3
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0179150).
