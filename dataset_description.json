@@ -1,5 +1,5 @@
 {
-  "Name": "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)",
+  "Name": "Resting-state fNIRS functional connectivity in adults with and without tinnitus (San Juan et al. 2017)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -14,7 +14,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000716/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

@@ -1,4 +1,6 @@
-# Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)
+# Resting-state fNIRS functional connectivity in adults with and without tinnitus (San Juan et al. 2017)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0179150-blue)](https://doi.org/10.1371/journal.pone.0179150)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
