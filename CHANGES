@@ -1,3 +1,6 @@
+1.0.6
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.5
   - Name changed to "Resting-state fNIRS functional connectivity in adults with and without tinnitus (San Juan et al. 2017)" (was "Resting-state fNIRS functional connectivity in tinnitus (Juan et al. 2017)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
