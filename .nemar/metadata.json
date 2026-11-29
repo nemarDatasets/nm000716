@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: fNIRS RSFC in Tinnitus",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, 8 non-tinnitus controls and 10 with subjective bilateral tinnitus. The recordings were made to examine resting-state functional connectivity in auditory and non-auditory brain regions. They are a BIDS-NIRS (SNIRF) conversion of a public Harvard Dataverse release and include 60-s silent baselines around a passive auditory block paradigm.",
-  "methods_description": "Data were recorded with a TechEn CW6 continuous-wave fNIRS system at 690 and 830 nm, mostly at 20 Hz, using 22 channels per hemisphere. The montage was placed relative to the 10-20 system over frontal, temporal, parietal and occipital regions. The paradigm consisted of 60-s silent baselines before and after a passive auditory block of pure tones, broadband noise and silence. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, 8 non-tinnitus controls and 10 with subjective bilateral tinnitus. Data were acquired with a TechEn CW6 system at 690 and 830 nm during 60-s silent baselines surrounding a passive auditory block paradigm. The dataset supports analysis of resting-state functional connectivity differences in auditory and non-auditory brain regions in tinnitus, and is converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690/830 nm, 20 Hz; one participant at 50 Hz) using 22 channels per hemisphere on a silicone band holding 30 optodes. The montage was placed relative to the 10-20 system over frontal, temporal, parietal and occipital regions. Recordings included 60-s silent baselines before and after a passive auditory paradigm of pure tones, broadband noise and silence.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,6 +33,9 @@
     },
     {
       "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -82,8 +85,6 @@
     ".json",
     ".md",
     ".nirs",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -91,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a56a54c934ca05b6f528cc324d6418ddfdaf1c1d0e3f05d4ad2b0abbed1d3a11"
+  "source_hash": "44af6bbcbbb28faf461118efcf2e82abbadfd668f34eb965656d2eb06d05663c"
 }
