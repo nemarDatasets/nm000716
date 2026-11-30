@@ -1,3 +1,7 @@
+1.0.12 2026-11-29
+  - README title set to the dataset Name "Replication Data for: fNIRS RSFC in Tinnitus" (it was "Resting-state fNIRS functional connectivity in adults with and without tinnitus (San Juan et al. 2017)").
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-29
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.1371_journal.pone.0179150.pdf).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
