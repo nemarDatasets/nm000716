@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 This is the data for a manuscript titled "Tinnitus Alters Resting State Functional Connectivity (RSFC) in Human Auditory and Non-Auditory Brain Regions as Measured by Functional Near-Infrared Spectroscopy (fNIRS)" submitted to PLOS
 
+
+## Citation and contact
+
+San Juan, Juan. "Replication Data for: fNIRS RSFC in Tinnitus". https://doi.org/10.7910/DVN/ZNZZBV. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: dataverse (dataverse:10.7910/dvn/znzzbv)
@@ -19,6 +24,17 @@ This is the data for a manuscript titled "Tinnitus Alters Resting State Function
 - Publication year: 2017
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.1371/journal.pone.0179150 (Tinnitus alters resting state functional connectivity (RSFC) in human auditory and non-auditory brain regions as measured by functional near-infrared spectroscopy (fNIRS)) [paper link (confirmed, repo;reverse)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The University of Michigan Institutional Review Board approved the study.
+
+
+## At a glance
+
+- 18 participant(s); 18 SNIRF recording(s); task(s): unknown; device (sidecar): TechEn CW6; sampling 20.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

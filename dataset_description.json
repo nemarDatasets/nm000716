@@ -20,7 +20,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.7910/dvn/znzzbv",
+      "DOI": "10.7910/dvn/znzzbv",
       "URL": "https://doi.org/10.7910/DVN/ZNZZBV"
     }
   ],
@@ -33,5 +33,5 @@
     "University of Michigan Center for Human Growth and Development",
     "Michigan Institute for Clinical and Health Research, UL1TR000433"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

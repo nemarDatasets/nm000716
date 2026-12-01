@@ -1,3 +1,10 @@
+1.0.15 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-11-30
   - CHANGES rewritten as a consistent, dated release history; no data changed.
 
