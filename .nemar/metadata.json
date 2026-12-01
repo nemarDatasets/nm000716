@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: fNIRS RSFC in Tinnitus",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, eight non-tinnitus controls and ten with subjective bilateral tinnitus, used to examine resting-state functional connectivity in auditory and non-auditory brain regions. Data were acquired with a TechEn CW6 system at 690 and 830 nm and converted to BIDS-NIRS (SNIRF) from the public Harvard Dataverse release. Recordings include 60-s silent baselines surrounding a passive auditory block paradigm.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690/830 nm, 20 Hz; one participant at 50 Hz) using 30 optodes in a silicone band, giving 22 channels per hemisphere. The montage was placed relative to the 10-20 system over frontal, temporal, parietal and occipital regions. Participants had 60-s silent baselines before and after a passive auditory block paradigm of pure tones, broadband noise and silence.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 18 adults, eight non-tinnitus controls and ten with subjective bilateral tinnitus. The data were used to examine how tinnitus alters resting-state functional connectivity in auditory and non-auditory brain regions. This is a BIDS-NIRS (SNIRF) conversion of the public Harvard Dataverse replication release.",
+  "methods_description": "Recordings were acquired with a TechEn CW6 continuous-wave fNIRS system (690 and 830 nm, 20 Hz sampling, 22 channels per hemisphere). Each session included 60-s silent baselines before and after a passive auditory block paradigm (pure tones, broadband noise, silence). Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "664f0622f58a26fd6faf8b8c7244f13d9d293f3717fa927763712d78461382e4"
+  "source_hash": "8a22d12fc497c466ea0e95232db94a5ff0752751bf21e3ba05428fc7b5656de5"
 }
